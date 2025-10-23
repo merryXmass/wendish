@@ -1,0 +1,25 @@
+{
+    "name": "John Anderson",
+    "age": 47,
+    "address": {
+        "street": "Shannon Mountains",
+        "city": "Conniehaven",
+        "state": "Arizona",
+        "zip": "26170"
+    },
+    "contact": {
+        "phone": "305.858.5387",
+        "servicePhone": "800626409"
+    },
+    "birthday": "1978-02-10",
+    "ip": "141.255.134.25",
+    "foo": "bar",
+    "profile": {
+        "about": "Explain economy rate health increase Republican condition your. Strategy significant situation capital.",
+        "bio": "Forward something than affect table whether full. Here old chance summer recent. Task major within make walk read chance."
+    },
+    "currency": [
+        "IQD",
+        "Iraqi dinar"
+    ]
+}
