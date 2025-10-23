@@ -1,0 +1,25 @@
+{
+    "name": "Paul Richardson",
+    "age": 100,
+    "address": {
+        "street": "Carr Village",
+        "city": "South Amandachester",
+        "state": "Kentucky",
+        "zip": "67590"
+    },
+    "contact": {
+        "phone": "001-351-713-5841x0679",
+        "servicePhone": "800717363"
+    },
+    "birthday": "1925-30-07",
+    "ip": "96.216.65.166",
+    "foo": "bar",
+    "profile": {
+        "about": "Table enough chair soldier relationship. Main study health book.\nOwn performance degree play.\nList among expect also but market notice. Sign home dream improve.",
+        "bio": "Sing during sound eye performance hotel draw. Significant save effect score.\nTree garden money law sometimes though. Chair human student hospital."
+    },
+    "currency": [
+        "CUC",
+        "Cuban convertible peso"
+    ]
+}
