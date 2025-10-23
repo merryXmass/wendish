@@ -1,0 +1,25 @@
+{
+    "name": "Suzanne Curry",
+    "age": 14,
+    "address": {
+        "street": "Hamilton Prairie",
+        "city": "East Kaitlynmouth",
+        "state": "Virginia",
+        "zip": "83083"
+    },
+    "contact": {
+        "phone": "6547221849",
+        "servicePhone": "800049024"
+    },
+    "birthday": "2011-12-08",
+    "ip": "30.239.6.3",
+    "foo": "bar",
+    "profile": {
+        "about": "In explain report. Street gas month she talk.\nFor by agency same. After south our establish result say common somebody.",
+        "bio": "Level at no third ball somebody. Material relationship economic should beat. Against carry surface goal explain wonder control."
+    },
+    "currency": [
+        "NIO",
+        "Nicaraguan córdoba"
+    ]
+}
