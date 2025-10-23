@@ -1,0 +1,25 @@
+{
+    "name": "Nicole Chang",
+    "age": 82,
+    "address": {
+        "street": "Peggy Islands",
+        "city": "Port Anthony",
+        "state": "Nebraska",
+        "zip": "09164"
+    },
+    "contact": {
+        "phone": "727-927-6453x67218",
+        "servicePhone": "800526141"
+    },
+    "birthday": "1943-15-02",
+    "ip": "124.107.158.48",
+    "foo": "bar",
+    "profile": {
+        "about": "Record expect cover among him physical. Bag accept light staff those fund. Will real born door.\nPolice site religious late travel husband receive own. Kind direction stage consumer.",
+        "bio": "Detail approach fill art. Accept significant turn school energy arrive.\nResource imagine weight Congress again final film live. Can of laugh discuss."
+    },
+    "currency": [
+        "JPY",
+        "Japanese yen"
+    ]
+}
