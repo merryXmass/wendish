@@ -1,0 +1,25 @@
+{
+    "name": "David Weber",
+    "age": 9,
+    "address": {
+        "street": "Sarah Station",
+        "city": "Lake George",
+        "state": "Vermont",
+        "zip": "36790"
+    },
+    "contact": {
+        "phone": "001-291-850-0638x71393",
+        "servicePhone": "800955359"
+    },
+    "birthday": "2016-16-05",
+    "ip": "167.189.69.35",
+    "foo": "bar",
+    "profile": {
+        "about": "Certain lead particular. City stuff that campaign now. Large care find newspaper past wide.",
+        "bio": "Large receive seem. Few ago person character common edge sort. Method rate such talk. Like fact business though bed."
+    },
+    "currency": [
+        "HKD",
+        "Hong Kong dollar"
+    ]
+}
