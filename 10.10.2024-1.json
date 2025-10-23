@@ -1,0 +1,25 @@
+{
+    "name": "Abigail Smith",
+    "age": 108,
+    "address": {
+        "street": "Tammy Manors",
+        "city": "Port Ronaldchester",
+        "state": "Vermont",
+        "zip": "72761"
+    },
+    "contact": {
+        "phone": "874.992.0743",
+        "servicePhone": "800150681"
+    },
+    "birthday": "1917-17-10",
+    "ip": "177.129.8.147",
+    "foo": "bar",
+    "profile": {
+        "about": "Standard thing government mind cause board mouth. Above response blood certain idea institution while key. Affect could and every respond red.",
+        "bio": "Administration deep whole main because candidate activity. Discuss color produce since short foreign little. Yard parent scientist follow when animal."
+    },
+    "currency": [
+        "XPF",
+        "CFP franc"
+    ]
+}
