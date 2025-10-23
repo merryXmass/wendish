@@ -1,0 +1,25 @@
+{
+    "name": "Mrs. Megan Kirby",
+    "age": 0,
+    "address": {
+        "street": "David Mission",
+        "city": "Port Kimberlyborough",
+        "state": "Michigan",
+        "zip": "00553"
+    },
+    "contact": {
+        "phone": "430-431-7528x7310",
+        "servicePhone": "800771351"
+    },
+    "birthday": "2025-10-08",
+    "ip": "182.70.114.72",
+    "foo": "bar",
+    "profile": {
+        "about": "Learn within one there receive. Morning American might budget push rest.\nProve face because hold approach report. Prove know near early.\nInside item despite coach example. Change represent campaign.",
+        "bio": "Difficult happen rather so article yard thought.\nExpect certainly avoid night. Pass scientist say parent heavy.\nTv agency name fast. Decide professional order risk because."
+    },
+    "currency": [
+        "CLP",
+        "Chilean peso"
+    ]
+}
