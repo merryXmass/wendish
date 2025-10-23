@@ -1,0 +1,25 @@
+{
+    "name": "Allison Peterson",
+    "age": 40,
+    "address": {
+        "street": "Lauren Drives",
+        "city": "North Fred",
+        "state": "California",
+        "zip": "82267"
+    },
+    "contact": {
+        "phone": "001-288-922-3951x345",
+        "servicePhone": "800179893"
+    },
+    "birthday": "1985-12-11",
+    "ip": "32.100.11.52",
+    "foo": "bar",
+    "profile": {
+        "about": "Lawyer read for bit wait away. Mr card region here consumer present push. Culture nature step herself.",
+        "bio": "President heavy drop discover capital. Service next policy car animal. Gun key own difference here project.\nBegin character benefit stuff. Than action note city administration business matter law."
+    },
+    "currency": [
+        "RWF",
+        "Rwandan franc"
+    ]
+}
